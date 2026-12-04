@@ -45,6 +45,7 @@ Managing drawdown, the peak-to-trough decline in an investment portfolio's value
 1. [Datasets](#datasets)
 1. [Setup](#setup)
 1. [Reproducing the Main Results](#reproducing-the-main-results)
+1. [Supplementary Code (optional)](#supplementary-code-optional)
 1. [Citation](#citation)
 
 ---
@@ -65,8 +66,9 @@ CAST/
 │   └── filter/
 │       ├── single_ckf.py
 │       └── cokf.py
-└── experiments/
-    └── m30_main_results.py
+├── experiments/
+│   └── m30_main_results.py
+└── supplementary/          # optional: further experiments and figures
 ```
 
 ## Overall Comparison
@@ -139,6 +141,12 @@ Running `experiments/m30_main_results.py` generates the following CSV files unde
 - `m30_main_results.csv`: full sweep over the reported MPC risk weights, one row per `(dataset, lambda, method)`.
 - `m30_main_results_best_lambda.csv`: post-hoc summary of the best-Sharpe operating point within the reported lambda grid. This file is provided only for inspecting the Fig. 6 lambda sensitivity analysis, not as a validation-selected evaluation protocol.
 
+
+---
+
+## Supplementary Code (optional)
+
+The main results above need only `experiments/`, `src/`, `data/` and `requirements.txt`. The [`supplementary/`](./supplementary/) folder is separate and optional: it holds code for the parts of the paper beyond the main experiment (further experiments and the figures), currently Table III and Figures 3–4, and will be updated as more code is added. It does not change any file used by the main experiment. See its [README](./supplementary/README.md) to run it.
 
 ---
 
