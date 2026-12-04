@@ -45,6 +45,7 @@ Managing drawdown, the peak-to-trough decline in an investment portfolio's value
 1. [Datasets](#datasets)
 1. [Setup](#setup)
 1. [Reproducing the Main Results](#reproducing-the-main-results)
+1. [Supplementary Code](#supplementary-code)
 1. [Citation](#citation)
 
 ---
@@ -65,8 +66,12 @@ CAST/
 │   └── filter/
 │       ├── single_ckf.py
 │       └── cokf.py
-└── experiments/
-    └── m30_main_results.py
+├── experiments/
+│   └── m30_main_results.py
+└── 补充材料代码/            # supplementary code: Table III windows, Figs. 3-4
+    ├── table3_crisis.py
+    ├── results/
+    └── figures/
 ```
 
 ## Overall Comparison
@@ -139,6 +144,12 @@ Running `experiments/m30_main_results.py` generates the following CSV files unde
 - `m30_main_results.csv`: full sweep over the reported MPC risk weights, one row per `(dataset, lambda, method)`.
 - `m30_main_results_best_lambda.csv`: post-hoc summary of the best-Sharpe operating point within the reported lambda grid. This file is provided only for inspecting the Fig. 6 lambda sensitivity analysis, not as a validation-selected evaluation protocol.
 
+
+---
+
+## Supplementary Code
+
+The [supplementary code](./%E8%A1%A5%E5%85%85%E6%9D%90%E6%96%99%E4%BB%A3%E7%A0%81/) covers the parts of the paper beyond the main experiment: further experiments and the figures. It currently reproduces Table III (the crisis windows, and the Market, BLSW, CSM, CKF and CAST rows) and Figures 3–4, and will be updated as more code is added. See its [README](./%E8%A1%A5%E5%85%85%E6%9D%90%E6%96%99%E4%BB%A3%E7%A0%81/README.md) for how to run it.
 
 ---
 
